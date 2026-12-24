@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Livingstone Maghenda | IT Technician &amp; Digital Marketer</title>
+    <title>Livingstone Maghenda | Software Engineering, IT &amp; Digital Marketing</title>
+    <meta name="description" content="Portfolio of Livingstone Maghenda, an IT technician, digital marketer and software engineering graduate in Nairobi, Kenya, and founder of Wazi Digital.">
 
     <!-- Optional speed boost: start connecting to Google's font servers early -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,9 +19,14 @@
     <!-- HEADER: the sticky top bar. The nav now lives INSIDE the header. -->
     <header class="site-header">
         <nav class="nav">
-            
             <a href="#top" class="logo">Livingstone Maghenda</a>
-            <ul class="nav-links">
+            <!-- Mobile menu button: hidden on desktop, opened and closed by script.js -->
+            <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -33,20 +39,20 @@
 
     <!-- HERO: the big intro. id="top" is where the logo link scrolls to. -->
     <section class="hero" id="top">
-        <p class="eyebrow">IT Technician · Digital Marketer · Nairobi, Kenya</p>
+        <p class="eyebrow">IT Technician · Digital Marketer · Software Engineering Graduate · Nairobi, Kenya</p>
         <h1>Making technology <em>work</em> for Kenyan businesses.</h1>
-        <p class="lead">I am a dedicated IT technician and digital marketer, building practical websites and digital solutions while growing as a software engineer.</p>
+        <p class="lead">I am a dedicated IT technician and digital marketer with software engineering training, building practical websites and digital solutions.</p>
         <div class="cta">
             <a href="#projects" class="btn btn-primary">View my work ↓</a>
-            <a href="/files/Livingstone-Maghenda-CV.pdf.pdf" class="btn btn-outline" download>Download CV ↗</a>
+            <a href="files/Livingstone-Maghenda-CV.pdf.pdf" class="btn btn-outline" download="Livingstone-Maghenda-CV.pdf">Download CV ↗</a>
         </div>
     </section>
 
     <main>
         <section id="about">
             <h2>About Me</h2>
-            <p>I’m Livingstone, a digital marketer and ICT technician with several years of experience managing social media, Google Business Profiles and branding for Kenyan SMEs. I founded Wazi Digital, an AI-augmented freelance agency, and I’m building Renewed, an AI-powered clean energy platform for African solar companies. I’m now growing my software engineering skills to build practical websites and digital tools.</p>
-            <img class="profile-image" src="./images/livingstone-portrait.jpeg.jpeg" alt="Livingstone Maghenda">
+            <p>I’m Livingstone, a digital marketer and ICT technician with several years of experience managing social media, Google Business Profiles and branding for Kenyan SMEs. I founded Wazi Digital, an AI-augmented freelance agency, and I’m building Renewed, an AI-powered clean energy platform for African solar companies. I completed the Software Engineering Program at Mediacrest Training College in 2026, and I use those skills to build practical websites and digital tools.</p>
+            <img class="profile-image" src="./images/livingstone-portrait.jpeg.jpeg" alt="Portrait of Livingstone Maghenda" width="150" height="150">
         </section>
 
         <section id="experience">
@@ -110,6 +116,7 @@
             <h2>Skills</h2>
             <ul>
                 <li>HTML &amp; Web Development – Building and structuring web pages.</li>
+                <li>Software Engineering – Back-end architecture, database management, Git, SDLC, testing and debugging.</li>
                 <li>IT Support – Troubleshooting hardware, software, and network issues.</li>
                 <li>Networking – Basic network setup, configuration, and troubleshooting.</li>
                 <li>Digital Marketing – Google Business Profile management, online presence, and digital advertising.</li>
@@ -123,7 +130,7 @@
             <h2>Education</h2>
             <ol>
                 <li>ICT Level V — Kenya Coast National Polytechnic (KCNP), Completed</li>
-                <li>Software Engineering — Currently pursuing</li>
+                <li>Software Engineering Program — Mediacrest Training College, Completed 2026 (graduation ceremony: 11 January 2027)</li>
                 <li>Clean Energy Entrepreneurship Programme, Cohort 3 — UK PACT, Strathmore University and the Ministry of Energy and Petroleum, 2026</li>
                 <li>Ajira Digital Program Certificate — Completed, 2021</li>
             </ol>
@@ -132,9 +139,9 @@
         <section id="projects">
             <h2>Projects</h2>
             <ul>
-                <li>Wazi Digital Website — Built the website for my digital agency, showcasing services, projects and digital solutions. <a href="https://labs.google.com/pomelli/website/8-eACFySqHD49sOK9U84W1" target="_blank" rel="noopener">View website</a></li>
-                <li>Wazi AI Studio — An AI-assisted digital presence assessment that helps businesses find ways to improve their online presence. The AI assistants live on a page of the Wazi Digital website. <a href="https://labs.google.com/pomelli/website/8-eACFySqHD49sOK9U84W1" target="_blank" rel="noopener">See the AI assistants</a></li>
-                <li>Greenlight Electricals &amp; Electronics (client work) — Managed digital marketing content and online presence for a local electronics and electrical business. <a href="https://www.instagram.com/greenlightelec?utm_source=ig_web_button_share_sheet&amp;stkn=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener">View their Instagram</a></li>
+                <li>Wazi Digital Website — Built the website for my digital agency, showcasing services, projects and digital solutions. <a href="https://www.wazidigital.com/" target="_blank" rel="noopener">View website</a></li>
+                <li>Wazi AI Studio — An AI-assisted digital presence assessment that helps businesses find ways to improve their online presence. <a href="https://www.wazidigital.com/" target="_blank" rel="noopener">Visit Wazi Digital</a></li>
+                <li>Greenlight Electricals &amp; Electronics (client work) — Managed digital marketing content and online presence for a local electronics and electrical business. <a href="https://www.instagram.com/greenlightelec" target="_blank" rel="noopener">View their Instagram</a></li>
                 <li>Renewed Clean Energy OS — An AI-powered platform that helps solar companies in Africa estimate customer needs, generate leads and manage inquiries. Currently at investor pitch stage.</li>
             </ul>
         </section>
@@ -145,7 +152,7 @@
             <ul>
                 <li>Email: <a href="mailto:livingstonemaghenda@gmail.com">livingstonemaghenda@gmail.com</a></li>
                 <li>Phone: <a href="tel:+254768735937">+254 768 735 937</a></li>
-                <li>LinkedIn: <a href="https://www.linkedin.com/in/livingstone-maghenda-118119270/" target="_blank" rel="noopener">LinkedIn Profile</a></li>
+                <li>LinkedIn: <a href="https://www.linkedin.com/in/livingstone-maghenda-118119270/" target="_blank" rel="noopener">Livingstone Maghenda</a></li>
             </ul>
         </section>
     </main>
@@ -154,6 +161,6 @@
     <footer>
         <p>&copy; 2026 Livingstone Maghenda.</p>
     </footer>
-<script src="/script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
